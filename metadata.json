@@ -1,0 +1,6 @@
+{
+  "name": "Policy Q and A",
+  "description": "Citation-grounded Policy and Contract Q&A RAG system with local embeddings, two-stage anti-hallucination guard, Gemini 3.5 Flash Lite structured outputs, and complete 8-file Python repository.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

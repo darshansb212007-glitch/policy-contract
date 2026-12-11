@@ -1,0 +1,27 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments & bytecode caches
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local model & evaluation artifacts
+.cache/
+sample_docs/
+
+# Node & frontend build artifacts
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
